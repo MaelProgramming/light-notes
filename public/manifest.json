@@ -1,0 +1,17 @@
+{
+  "name": "LightNote",
+  "short_name": "LightNote",
+  "description": "Prenez des notes vocales rapidement avec tags et suppression",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f5f5",
+  "theme_color": "#4CAF50",
+   "display_override": ["fullscreen", "minimal-ui"],
+  "icons": [
+    {
+      "src": "/assets/icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ]
+}
